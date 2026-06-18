@@ -1,0 +1,123 @@
+origin,destination,airline,price,budget_level,duration_mins,stops
+Goa,Kolkata,SpiceJet,10583,high,189,0
+Jaipur,Ahmedabad,Air India,5917,medium,174,0
+Goa,Kolkata,Vistara,8365,high,92,1
+Mumbai,Kochi,GoAir,9778,high,150,0
+Mumbai,Delhi,AirAsia India,8160,high,168,0
+Mumbai,Delhi,Vistara,6322,medium,180,0
+Mumbai,Delhi,Indigo,4560,low,200,0
+Delhi,Hyderabad,Vistara,7546,medium,104,1
+Kolkata,Jaipur,Vistara,7495,medium,157,0
+Mumbai,Bengaluru,SpiceJet,2084,low,188,0
+Kolkata,Ahmedabad,Air India,2923,low,60,0
+Chennai,Goa,Air India,1969,low,89,0
+Mumbai,Kochi,SpiceJet,3451,low,105,1
+Ahmedabad,Kochi,Vistara,7214,medium,205,0
+Bengaluru,Chennai,Vistara,3363,low,56,0
+Delhi,Mumbai,AirAsia India,7555,medium,100,0
+Kochi,Chennai,AirAsia India,11524,high,76,0
+Ahmedabad,Jaipur,GoAir,3798,low,194,0
+Kolkata,Ahmedabad,GoAir,8695,high,144,0
+Hyderabad,Mumbai,AirAsia India,6602,medium,157,1
+Mumbai,Goa,SpiceJet,7584,medium,167,0
+Jaipur,Mumbai,Air India,10536,high,119,1
+Jaipur,Goa,SpiceJet,10981,high,132,0
+Mumbai,Chennai,Vistara,8634,high,168,1
+Kolkata,Kochi,IndiGo,9969,high,133,0
+Jaipur,Ahmedabad,Air India,7629,medium,116,0
+Chennai,Ahmedabad,GoAir,6095,medium,52,0
+Mumbai,Bengaluru,Air India,8158,high,192,0
+Ahmedabad,Hyderabad,SpiceJet,9499,high,54,0
+Kolkata,Mumbai,Air India,8333,high,112,0
+Ahmedabad,Chennai,GoAir,7530,medium,191,0
+Jaipur,Delhi,AirAsia India,10355,high,140,1
+Chennai,Kochi,Vistara,5354,medium,80,0
+Kolkata,Goa,IndiGo,10752,high,97,0
+Chennai,Delhi,AirAsia India,9216,high,200,0
+Mumbai,Kolkata,Air India,6085,medium,142,0
+Kolkata,Bengaluru,IndiGo,9880,high,120,0
+Delhi,Hyderabad,GoAir,6500,medium,82,1
+Mumbai,Goa,IndiGo,10696,high,170,1
+Jaipur,Bengaluru,Vistara,5008,medium,63,0
+Jaipur,Kochi,IndiGo,2480,low,175,0
+Kochi,Mumbai,AirAsia India,2033,low,88,0
+Mumbai,Bengaluru,Air India,3511,low,156,0
+Hyderabad,Chennai,SpiceJet,9311,high,163,0
+Kochi,Chennai,SpiceJet,6585,medium,208,0
+Kochi,Jaipur,AirAsia India,3595,low,103,0
+Chennai,Hyderabad,AirAsia India,2490,low,111,0
+Hyderabad,Kochi,IndiGo,3566,low,154,1
+Ahmedabad,Hyderabad,GoAir,8997,high,58,0
+Kolkata,Delhi,AirAsia India,6351,medium,166,0
+Ahmedabad,Jaipur,Air India,6140,medium,210,0
+Jaipur,Delhi,IndiGo,10152,high,88,0
+Bengaluru,Delhi,IndiGo,2146,low,128,0
+Jaipur,Bengaluru,IndiGo,9384,high,127,1
+Chennai,Kochi,GoAir,10352,high,162,0
+Kochi,Kolkata,IndiGo,8830,high,132,0
+Delhi,Kolkata,IndiGo,5734,medium,197,0
+Ahmedabad,Goa,Vistara,10482,high,94,1
+Hyderabad,Chennai,AirAsia India,9183,high,121,0
+Kochi,Bengaluru,SpiceJet,12233,high,175,0
+Jaipur,Hyderabad,Vistara,8031,high,132,0
+Bengaluru,Chennai,Vistara,8454,high,176,0
+Ahmedabad,Chennai,SpiceJet,10049,high,166,0
+Kolkata,Goa,Vistara,6414,medium,153,0
+Ahmedabad,Chennai,GoAir,8992,high,63,0
+Hyderabad,Chennai,Vistara,11975,high,177,1
+Delhi,Hyderabad,Air India,5937,medium,83,0
+Jaipur,Bengaluru,AirAsia India,9065,high,57,0
+Bengaluru,Chennai,Vistara,10038,high,191,1
+Mumbai,Chennai,Air India,3330,low,80,0
+Hyderabad,Delhi,AirAsia India,6302,medium,119,1
+Jaipur,Kochi,SpiceJet,5460,medium,191,0
+Goa,Kolkata,Air India,11340,high,84,0
+Chennai,Ahmedabad,SpiceJet,7524,medium,179,0
+Delhi,Mumbai,Vistara,6748,medium,200,1
+Bengaluru,Mumbai,SpiceJet,10319,high,138,0
+Hyderabad,Kochi,GoAir,7646,medium,132,0
+Ahmedabad,Kochi,Air India,10760,high,109,1
+Delhi,Jaipur,Vistara,9471,high,147,1
+Ahmedabad,Chennai,AirAsia India,3999,low,59,0
+Hyderabad,Mumbai,GoAir,7329,medium,75,1
+Mumbai,Kolkata,GoAir,8501,high,86,1
+Ahmedabad,Bengaluru,Air India,2705,low,117,0
+Kochi,Hyderabad,AirAsia India,8177,high,70,0
+Ahmedabad,Goa,GoAir,8203,high,131,1
+Hyderabad,Jaipur,IndiGo,11186,high,110,0
+Chennai,Bengaluru,AirAsia India,2924,low,75,0
+Jaipur,Bengaluru,Air India,6831,medium,57,0
+Kolkata,Jaipur,IndiGo,6173,medium,145,1
+Bengaluru,Delhi,Air India,10123,high,194,0
+Bengaluru,Kolkata,Air India,2917,low,147,0
+Hyderabad,Delhi,GoAir,3581,low,168,0
+Jaipur,Kolkata,Vistara,2073,low,169,0
+Ahmedabad,Goa,GoAir,3663,low,163,0
+Kochi,Chennai,Vistara,12453,high,158,0
+Jaipur,Kolkata,Vistara,4656,medium,173,0
+Chennai,Kolkata,SpiceJet,10737,high,197,0
+Ahmedabad,Kochi,Vistara,2208,low,151,0
+Delhi,Bengaluru,GoAir,2735,low,205,1
+Kolkata,Delhi,Air India,11767,high,140,0
+Ahmedabad,Delhi,Air India,11428,high,85,0
+Kochi,Ahmedabad,AirAsia India,1961,low,162,0
+Kochi,Bengaluru,Vistara,3245,low,125,0
+Goa,Ahmedabad,Air India,4424,medium,188,0
+Hyderabad,Kolkata,GoAir,6315,medium,92,0
+Jaipur,Kochi,Vistara,7372,medium,79,1
+Mumbai,Delhi,Air India,5576,medium,151,0
+Mumbai,Chennai,SpiceJet,1498,low,187,0
+Jaipur,Kolkata,Vistara,5893,medium,147,0
+Mumbai,Goa,AirAsia India,5312,medium,56,0
+Kochi,Jaipur,Air India,2685,low,168,0
+Ahmedabad,Bengaluru,SpiceJet,3054,low,61,0
+Kolkata,Bengaluru,SpiceJet,3001,low,110,0
+Goa,Kolkata,SpiceJet,7764,medium,188,1
+Kochi,Chennai,AirAsia India,4437,medium,156,0
+Jaipur,Ahmedabad,GoAir,8647,high,121,0
+Ahmedabad,Hyderabad,Vistara,5013,medium,163,0
+Goa,Mumbai,IndiGo,7575,medium,141,0
+Goa,Jaipur,Vistara,5100,medium,81,1
+Mumbai,Chennai,AirAsia India,5132,medium,202,0
+Delhi,Hyderabad,Vistara,5118,medium,194,0
+Delhi,Ahmedabad,GoAir,4994,medium,105,0

@@ -1,0 +1,101 @@
+city,hotel_name,price_per_night,rating,budget_level
+Delhi,Oberoi Delhi,4828,3.3,low
+Delhi,Oberoi Delhi Suites,16425,4.2,high
+Delhi,Taj Delhi,7139,4.2,medium
+Delhi,Novotel Delhi,12464,3.8,high
+Delhi,Sheraton Delhi,8053,4.5,medium
+Delhi,ITC Delhi Suites,4273,3.4,low
+Delhi,Leela Delhi,5940,4.7,medium
+Delhi,Lemon Tree Delhi,6763,4.1,medium
+Delhi,Radisson Delhi,5962,4.2,medium
+Delhi,Oberoi Delhi,3860,5.0,low
+Mumbai,Hyatt Mumbai Suites,6714,4.3,low
+Mumbai,Leela Mumbai,5187,4.4,low
+Mumbai,Oberoi Mumbai Suites,5005,3.3,low
+Mumbai,Radisson Mumbai,26275,4.1,high
+Mumbai,Leela Mumbai Suites,9876,4.6,medium
+Mumbai,Leela Mumbai,7646,4.8,low
+Mumbai,Leela Mumbai,13266,3.9,medium
+Mumbai,Marriott Mumbai,12415,3.5,medium
+Mumbai,Lemon Tree Mumbai,10965,3.4,medium
+Mumbai,ITC Mumbai,3385,4.7,low
+Bengaluru,ITC Bengaluru Suites,11458,4.2,medium
+Bengaluru,Radisson Bengaluru,23670,3.5,high
+Bengaluru,Novotel Bengaluru Suites,3938,4.4,low
+Bengaluru,Novotel Bengaluru Suites,10786,3.2,medium
+Bengaluru,Radisson Bengaluru,5157,4.9,low
+Bengaluru,ITC Bengaluru,5444,4.7,low
+Bengaluru,Novotel Bengaluru Suites,4323,4.1,low
+Bengaluru,Novotel Bengaluru Suites,12002,3.0,medium
+Bengaluru,Leela Bengaluru Suites,10519,3.5,medium
+Bengaluru,Hyatt Bengaluru Suites,16404,4.5,high
+Chennai,Oberoi Chennai Suites,9030,3.3,medium
+Chennai,Sheraton Chennai Suites,7322,4.7,low
+Chennai,Radisson Chennai Suites,27375,4.5,high
+Chennai,Hyatt Chennai Suites,6059,3.9,low
+Chennai,Novotel Chennai,3524,3.7,low
+Chennai,Lemon Tree Chennai,8058,3.1,medium
+Chennai,Taj Chennai,29085,3.7,high
+Chennai,Novotel Chennai,9755,4.1,medium
+Chennai,Lemon Tree Chennai,6874,4.6,low
+Chennai,Hyatt Chennai,10902,3.8,medium
+Kolkata,Sheraton Kolkata Suites,3806,3.1,low
+Kolkata,Leela Kolkata Suites,4569,3.4,low
+Kolkata,Sheraton Kolkata,6789,3.5,low
+Kolkata,Oberoi Kolkata,24017,3.2,high
+Kolkata,Novotel Kolkata Suites,27347,4.7,high
+Kolkata,ITC Kolkata,11285,4.8,medium
+Kolkata,ITC Kolkata,19346,4.9,high
+Kolkata,Sheraton Kolkata,13984,5.0,medium
+Kolkata,Novotel Kolkata Suites,9555,3.6,medium
+Kolkata,Taj Kolkata,14127,3.6,medium
+Goa,Taj Goa,14985,4.1,medium
+Goa,Taj Goa Suites,4522,3.1,low
+Goa,Oberoi Goa Suites,3982,4.9,low
+Goa,Lemon Tree Goa,13073,3.2,medium
+Goa,Lemon Tree Goa,5136,3.4,low
+Goa,Leela Goa,5457,3.9,low
+Goa,Oberoi Goa,12612,5.0,medium
+Goa,Oberoi Goa,9085,4.9,medium
+Goa,Oberoi Goa Suites,4292,3.9,low
+Goa,Novotel Goa Suites,14611,4.3,medium
+Jaipur,Taj Jaipur Suites,13434,3.2,medium
+Jaipur,ITC Jaipur,27164,4.1,high
+Jaipur,Marriott Jaipur,5808,3.4,low
+Jaipur,Marriott Jaipur,3416,3.2,low
+Jaipur,Radisson Jaipur Suites,5732,4.5,low
+Jaipur,Marriott Jaipur,6503,4.1,low
+Jaipur,Oberoi Jaipur,29810,3.3,high
+Jaipur,Taj Jaipur Suites,9213,3.9,medium
+Jaipur,Taj Jaipur,28044,4.9,high
+Jaipur,Taj Jaipur Suites,5044,4.3,low
+Hyderabad,Leela Hyderabad Suites,21659,4.9,high
+Hyderabad,ITC Hyderabad Suites,4331,5.0,low
+Hyderabad,ITC Hyderabad Suites,5721,4.6,low
+Hyderabad,Radisson Hyderabad Suites,28284,3.5,high
+Hyderabad,ITC Hyderabad Suites,3317,4.7,low
+Hyderabad,Hyatt Hyderabad,20729,3.6,high
+Hyderabad,Hyatt Hyderabad,11264,3.7,medium
+Hyderabad,Oberoi Hyderabad Suites,7173,3.8,low
+Hyderabad,Novotel Hyderabad,5139,3.4,low
+Hyderabad,Marriott Hyderabad,10831,4.5,medium
+Kochi,Leela Kochi,16895,3.8,high
+Kochi,Lemon Tree Kochi,6572,3.0,low
+Kochi,Novotel Kochi Suites,27076,4.3,high
+Kochi,Leela Kochi,20410,4.2,high
+Kochi,Oberoi Kochi Suites,5533,4.3,low
+Kochi,Leela Kochi,4042,3.4,low
+Kochi,Radisson Kochi Suites,25085,4.1,high
+Kochi,Radisson Kochi,5350,3.4,low
+Kochi,Lemon Tree Kochi Suites,6619,3.9,low
+Kochi,Hyatt Kochi,14521,4.5,medium
+Ahmedabad,Oberoi Ahmedabad,13072,3.7,medium
+Ahmedabad,Hyatt Ahmedabad Suites,4631,3.3,low
+Ahmedabad,Taj Ahmedabad,14961,4.5,medium
+Ahmedabad,Sheraton Ahmedabad,9592,4.4,medium
+Ahmedabad,Radisson Ahmedabad,3045,4.8,low
+Ahmedabad,Oberoi Ahmedabad Suites,7243,3.9,low
+Ahmedabad,Novotel Ahmedabad,11739,3.3,medium
+Ahmedabad,Sheraton Ahmedabad Suites,24756,3.6,high
+Ahmedabad,Sheraton Ahmedabad Suites,12135,3.9,medium
+Ahmedabad,Novotel Ahmedabad,6888,3.9,low
